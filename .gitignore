@@ -1,0 +1,41 @@
+# Python
+__pycache__/
+larq_env/
+*.py[cod]
+*.egg-info/
+dist/
+build/
+.venv/
+venv/
+env/
+
+# Training outputs
+*.h5
+*.json
+*.keras
+*.pb
+*.ckpt*
+saved_model/
+
+# Jupyter
+.ipynb_checkpoints/
+
+# STM32CubeIDE build artefacts
+Debug/
+Release/
+*.su
+*.d
+*.o
+*.a
+*.elf
+*.hex
+*.bin
+*.map
+*.list
+.settings/
+.cproject
+.project
+
+# OS
+.DS_Store
+Thumbs.db
